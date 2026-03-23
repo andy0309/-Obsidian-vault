@@ -9,6 +9,7 @@
 - 用 `Templates/Knowledge_Atomic` 產出原子知識：每則必須至少連到 1 個 MOC（Project 或 Area）
 - 用 `Templates/Project_MOC` 做專案入口：目標、範圍、任務、連結都集中在一張
 - 用 `Templates/Reference` 收來源/摘錄：盡量保持「原貌」，改寫留到 `Knowledge`
+- 打開 `SOP_Obsidian` 當作每天/每週的操作手冊
 
 ## PARA vs Zettelkasten（你這套系統採用的方式）
 - PARA：用 `Projects/Areas` 描述你「正在做什麼、負責什麼」，適合做行動與檢視。

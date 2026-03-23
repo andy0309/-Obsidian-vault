@@ -17,7 +17,7 @@ review_frequency: weekly
 - 週檢視能看出「做了什麼、接下來要做什麼」
 
 ## 目前進行的 Projects（Project 連結）
-- [[Project Name]]
+- [[樹梅派 IPCAM]]
 
 ## 本週聚焦（Weekly Focus）
 - 
