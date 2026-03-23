@@ -1,0 +1,15 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace*
+.obsidian/cache/*
+.obsidian/plugins/*
+!.obsidian/plugins/enabled.json
+.obsidian/snippets/*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
